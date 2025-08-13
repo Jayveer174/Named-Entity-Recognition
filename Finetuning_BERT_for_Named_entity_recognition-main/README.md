@@ -1,2 +1,3 @@
 # Finetuning_BERT_for_Named_entity_recognition
-Fintuned BERT for NER task
+Fine-tuned BERT for NER task
+To view the code, go to the code section of file above.
